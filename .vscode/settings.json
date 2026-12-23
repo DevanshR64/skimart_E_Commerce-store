@@ -1,0 +1,9 @@
+{
+    "dotnet.defaultSolution": "skimart/skimart.slnx",
+    "[csharp]": {
+        "editor.quickSuggestions": {
+            "other": "on"
+        },
+        "editor.quickSuggestionsDelay": 50
+    }
+}
